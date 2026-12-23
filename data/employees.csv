@@ -1,0 +1,61 @@
+employee_id,employee_name,designation,channel,region,territory_id,territory_name,joining_date
+E001,Sales Employee 01,Sales Officer,GT,Dhaka,T001,Dhaka North,2023-11-18
+E002,Sales Employee 02,Sales Officer,GT,Dhaka,T002,Dhaka South,2023-09-22
+E003,Sales Employee 03,Sales Officer,GT,Dhaka,T003,Dhaka East,2023-02-18
+E004,Sales Employee 04,Sales Officer,GT,Dhaka,T004,Dhaka West,2023-12-04
+E005,Sales Employee 05,Sales Officer,GT,Chattogram,T005,Chattogram North,2023-02-04
+E006,Sales Employee 06,Sales Officer,GT,Chattogram,T006,Chattogram South,2023-03-18
+E007,Sales Employee 07,Sales Officer,GT,Chattogram,T007,Chattogram East,2023-11-09
+E008,Sales Employee 08,Sales Officer,GT,Chattogram,T008,Chattogram West,2023-09-01
+E009,Sales Employee 09,Sales Officer,GT,Rajshahi,T009,Rajshahi North,2023-12-11
+E010,Sales Employee 10,Sales Officer,GT,Rajshahi,T010,Rajshahi South,2023-01-21
+E011,Sales Employee 11,Sales Officer,GT,Rajshahi,T011,Rajshahi East,2023-05-17
+E012,Sales Employee 12,Sales Officer,GT,Rajshahi,T012,Rajshahi West,2023-01-03
+E013,Sales Employee 13,Sales Officer,GT,Khulna,T013,Khulna North,2023-08-17
+E014,Sales Employee 14,Sales Officer,GT,Khulna,T014,Khulna South,2023-09-18
+E015,Sales Employee 15,Sales Officer,GT,Khulna,T015,Khulna East,2023-01-21
+E016,Sales Employee 16,Sales Officer,GT,Khulna,T016,Khulna West,2023-05-11
+E017,Sales Employee 17,Sales Officer,GT,Sylhet,T017,Sylhet North,2023-02-23
+E018,Sales Employee 18,Sales Officer,GT,Sylhet,T018,Sylhet South,2023-12-06
+E019,Sales Employee 19,Sales Officer,GT,Sylhet,T019,Sylhet East,2023-05-22
+E020,Sales Employee 20,Sales Officer,GT,Sylhet,T020,Sylhet West,2023-07-10
+E021,Sales Employee 21,Sales Officer,GT,Barishal,T021,Barishal North,2023-09-01
+E022,Sales Employee 22,Sales Officer,GT,Barishal,T022,Barishal South,2023-02-21
+E023,Sales Employee 23,Sales Officer,GT,Barishal,T023,Barishal East,2023-12-16
+E024,Sales Employee 24,Sales Officer,GT,Barishal,T024,Barishal West,2023-02-21
+E025,Sales Employee 25,Sales Officer,GT,Rangpur,T025,Rangpur North,2023-08-01
+E026,Sales Employee 26,Sales Officer,GT,Rangpur,T026,Rangpur South,2023-01-15
+E027,Sales Employee 27,Sales Officer,GT,Rangpur,T027,Rangpur East,2023-04-19
+E028,Sales Employee 28,Sales Officer,GT,Rangpur,T028,Rangpur West,2023-06-21
+E029,Sales Employee 29,Sales Officer,GT,Mymensingh,T029,Mymensingh North,2023-07-10
+E030,Sales Employee 30,Sales Officer,GT,Mymensingh,T030,Mymensingh South,2023-12-21
+E031,Sales Employee 31,Sales Officer,GT,Mymensingh,T031,Mymensingh East,2023-05-04
+E032,Sales Employee 32,Sales Officer,GT,Mymensingh,T032,Mymensingh West,2023-12-02
+E033,Sales Employee 33,Sales Officer,GT,Dhaka,T001,Dhaka North,2023-01-19
+E034,Sales Employee 34,Sales Officer,GT,Chattogram,T005,Chattogram North,2023-12-10
+E035,Sales Employee 35,Sales Officer,GT,Rajshahi,T009,Rajshahi North,2023-02-17
+E036,Sales Employee 36,Sales Officer,GT,Khulna,T013,Khulna North,2023-10-04
+E037,Sales Employee 37,Sales Officer,GT,Sylhet,T017,Sylhet North,2023-10-20
+E038,Sales Employee 38,Sales Officer,GT,Barishal,T021,Barishal North,2023-03-22
+E039,Sales Employee 39,Sales Officer,GT,Rangpur,T025,Rangpur North,2023-08-13
+E040,Sales Employee 40,Sales Officer,GT,Mymensingh,T029,Mymensingh North,2023-08-18
+E041,Sales Employee 41,Key Account Officer,MT,Dhaka,T001,Dhaka North,2023-04-13
+E042,Sales Employee 42,Key Account Officer,MT,Dhaka,T002,Dhaka South,2023-07-13
+E043,Sales Employee 43,Key Account Officer,MT,Dhaka,T003,Dhaka East,2023-03-10
+E044,Sales Employee 44,Key Account Officer,MT,Chattogram,T005,Chattogram North,2023-05-20
+E045,Sales Employee 45,Key Account Officer,MT,Chattogram,T006,Chattogram South,2023-08-21
+E046,Sales Employee 46,Key Account Officer,MT,Chattogram,T007,Chattogram East,2023-03-14
+E047,Sales Employee 47,Key Account Officer,MT,Rajshahi,T009,Rajshahi North,2023-06-18
+E048,Sales Employee 48,Key Account Officer,MT,Rajshahi,T010,Rajshahi South,2023-01-22
+E049,Sales Employee 49,Key Account Officer,MT,Rajshahi,T011,Rajshahi East,2023-05-14
+E050,Sales Employee 50,Key Account Officer,MT,Khulna,T013,Khulna North,2023-04-02
+E051,Sales Employee 51,Key Account Officer,MT,Khulna,T014,Khulna South,2023-08-05
+E052,Sales Employee 52,Key Account Officer,MT,Khulna,T015,Khulna East,2023-12-03
+E053,Sales Employee 53,Key Account Officer,MT,Sylhet,T017,Sylhet North,2023-12-02
+E054,Sales Employee 54,Key Account Officer,MT,Sylhet,T018,Sylhet South,2023-12-19
+E055,Sales Employee 55,Key Account Officer,MT,Barishal,T021,Barishal North,2023-03-16
+E056,Sales Employee 56,Key Account Officer,MT,Barishal,T022,Barishal South,2023-03-08
+E057,Sales Employee 57,Key Account Officer,MT,Rangpur,T025,Rangpur North,2023-03-17
+E058,Sales Employee 58,Key Account Officer,MT,Rangpur,T026,Rangpur South,2023-11-23
+E059,Sales Employee 59,Key Account Officer,MT,Mymensingh,T029,Mymensingh North,2023-06-11
+E060,Sales Employee 60,Key Account Officer,MT,Mymensingh,T030,Mymensingh South,2023-07-01

@@ -1,0 +1,31 @@
+sku_id,product_name,category,brand,pack_size,list_price_bdt,unit_cost_bdt,shelf_life_days
+SKU001,Plain Yogurt 80g,Dairy,Nova,80g,30,19,21
+SKU002,Sweet Yogurt 100g,Dairy,Nova,100g,45,29,21
+SKU003,Mango Yogurt 100g,Dairy,Nova,100g,48,30,21
+SKU004,Greek Yogurt 150g,Dairy,Nova,150g,80,52,21
+SKU005,UHT Milk 200ml,Dairy,Nova,200ml,45,31,180
+SKU006,UHT Milk 1L,Dairy,Nova,1L,120,86,180
+SKU007,Butter Biscuit 45g,Biscuits & Snacks,Nova,45g,25,15,270
+SKU008,Chocolate Biscuit 60g,Biscuits & Snacks,Nova,60g,35,21,270
+SKU009,Cream Biscuit 90g,Biscuits & Snacks,Nova,90g,50,30,270
+SKU010,Crackers 100g,Biscuits & Snacks,Nova,100g,55,34,270
+SKU011,Potato Chips 25g,Biscuits & Snacks,Nova,25g,25,13,180
+SKU012,Snack Mix 80g,Biscuits & Snacks,Nova,80g,60,37,180
+SKU013,Mango Drink 250ml,Beverages,Nova,250ml,35,21,180
+SKU014,Orange Drink 250ml,Beverages,Nova,250ml,35,22,180
+SKU015,Mixed Fruit Juice 500ml,Beverages,Nova,500ml,75,47,180
+SKU016,Lemon Drink 250ml,Beverages,Nova,250ml,32,18,180
+SKU017,Iced Tea 300ml,Beverages,Nova,300ml,50,30,180
+SKU018,Fruit Nectar 1L,Beverages,Nova,1L,140,92,180
+SKU019,Semolina 500g,Staples,Nova,500g,65,45,365
+SKU020,Wheat Flour 1kg,Staples,Nova,1kg,75,56,365
+SKU021,Rice 1kg,Staples,Nova,1kg,95,76,365
+SKU022,Lentils 500g,Staples,Nova,500g,105,81,365
+SKU023,Salt 500g,Staples,Nova,500g,25,16,730
+SKU024,Sugar 1kg,Staples,Nova,1kg,130,106,365
+SKU025,Tomato Ketchup 300g,Culinary,Nova,300g,100,63,365
+SKU026,Chili Sauce 200g,Culinary,Nova,200g,80,49,365
+SKU027,Mixed Spice 50g,Culinary,Nova,50g,45,24,365
+SKU028,Instant Noodles 60g,Culinary,Nova,60g,30,18,270
+SKU029,Mayonnaise 200g,Culinary,Nova,200g,125,77,270
+SKU030,Soup Mix 50g,Culinary,Nova,50g,55,32,365
