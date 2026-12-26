@@ -1,81 +1,109 @@
 # FMCG Sales Analysis Project
 
+An end-to-end Sales and Operations Analytics portfolio project using Excel, SQL, Power BI, and Python.
+
 ## Project Overview
 
-An end-to-end FMCG Sales Analytics portfolio project designed to transform raw business data into actionable insights using Excel, SQL, Power BI, and Python.
+This project simulates the business operations of Nova Consumer Foods, a fictional FMCG company, covering January 2024 to December 2025.
 
-This project simulates real-world FMCG business scenarios to support data-driven decision-making, sales performance improvement, and operational efficiency.
+The objective is to transform transactional business data into actionable insights for commercial performance, sales operations, distribution, and inventory management.
 
-## Business Objectives
+## Executive Dashboard
 
-- Analyze sales performance across regions, territories, and channels.
-- Monitor sales targets and achievement.
-- Evaluate product and SKU-level performance.
-- Analyze sales returns and inventory movement.
-- Measure outlet coverage and sales force productivity.
-- Evaluate Permanent Journey Plan (PJP) compliance.
-- Develop interactive dashboards and automated reports.
-- Identify business growth opportunities.
+![Executive Dashboard](screenshots/01_Executive_Dashboard.PNG)
+
+[Explore Excel Analytics](excel/README.md) | [Download Excel Workbook](excel/FMCG_Sales_Analysis.xlsx)
+
+## Dataset Overview
+
+| Dimension | Details |
+|---|---:|
+| Analysis Period | 2024-2025 |
+| Data Tables | 11 |
+| Sales Transaction Lines | 100,000 |
+| Sales Employees | 60 |
+| Distributors | 40 |
+| Retail Outlets | 2,000 |
+| Product SKUs | 30 |
+| Regions | 8 |
+| Sales Channels | GT and MT |
+
+## Key Business Insights - 2025
+
+| KPI | Result |
+|---|---:|
+| Total Sales | BDT 84.08 Million |
+| Target Achievement | 110.44% |
+| YoY Sales Growth | 13.17% |
+| Net Sales | BDT 81.77 Million |
+| Return Rate | 2.75% |
+| Total Invoices | 22,731 |
+| MT PJP Compliance | 83.03% |
+| MT Annual Billing Coverage | 100% |
+
+## Business Analysis
+
+- Sales and Target Achievement
+- Regional and Channel Performance
+- Product and Category Contribution
+- Year-over-Year Growth
+- Return Management
+- Sales Force Productivity
+- PJP Compliance
+- Employee Performance Ranking
+- Outlet Coverage
+- Inventory and Stock Alerts
+
+## Data Model
+
+The Excel Power Pivot data model contains five dimension tables and six fact tables.
+
+![Data Model](screenshots/02_Data_Model.PNG)
 
 ## Tools & Technologies
 
-| Tool | Application |
-|------|-------------|
-| Microsoft Excel | Data cleaning, Power Query, Pivot Tables and reporting |
-| SQL | Data extraction, transformation and business analysis |
-| Power BI | Data modeling, DAX and interactive dashboards |
-| Python | Data analysis, visualization and automation |
-| GitHub | Version control and project documentation |
+| Tool | Application | Status |
+|---|---|---|
+| Excel | Power Query, Power Pivot, DAX and Dashboards | Completed |
+| SQL | Database queries and business analysis | Planned |
+| Power BI | Interactive business intelligence dashboards | Planned |
+| Python | Data analysis and reporting automation | Planned |
+| GitHub | Version control and documentation | In Progress |
 
-## Key Performance Indicators (KPIs)
+## Repository Structure
 
-- Total Sales Revenue
-- Sales Growth %
-- Target Achievement %
-- Sales Return %
-- SKU-wise Sales Performance
-- Outlet Coverage %
-- PJP Compliance %
-- Sales Force Productivity
-- Inventory Performance
-
-## Planned Repository Structure
-
-- `data/` - Raw and cleaned datasets
-- `excel/` - Excel analysis and dashboards
-- `sql/` - SQL scripts and business queries
-- `power-bi/` - Power BI reports and dashboards
-- `python/` - Python analysis and automation
-- `screenshots/` - Dashboard previews
-- `documentation/` - Methodology and business insights
+- [data](data/) - Synthetic datasets
+- [excel](excel/) - Excel analytics workbook and documentation
+- [sql](sql/) - SQL business analysis
+- [power-bi](power-bi/) - Power BI dashboards
+- [python](python/) - Python analytics and automation
+- [screenshots](screenshots/) - Portfolio previews
+- [documentation](documentation/) - Methodology and business insights
 
 ## Project Roadmap
 
 - [x] GitHub Repository Setup
-- [ ] Professional README
-- [ ] Dataset Preparation
-- [ ] Excel Sales Analysis
+- [x] Dataset Preparation
+- [x] Excel Data Modeling
+- [x] Interactive Executive Sales Dashboard
+- [x] Advanced Sales Operations Analytics
+- [x] Excel Documentation
 - [ ] SQL Business Analysis
 - [ ] Power BI Dashboard
 - [ ] Python Analytics and Automation
-- [ ] Business Insights and Recommendations
-- [ ] Final Portfolio Documentation
+- [ ] Final Business Insights and Recommendations
 
 ## Data Privacy
 
-This project will use synthetic datasets designed to simulate realistic FMCG business operations. No confidential company, employee, or customer information will be disclosed.
-
-## Project Status
-
-In Progress
+All datasets are synthetic and created for analytical demonstration. No actual company, employee, customer, or confidential business data is used.
 
 ## Author
 
 **Mustafi**
 
-Business Development | Sales Analysis | Data Analytics
+Business Development | Sales Operations | Data Analytics
 
-GitHub: https://github.com/Mustafi18
+[GitHub Profile](https://github.com/Mustafi18)
 
 ## License
 
