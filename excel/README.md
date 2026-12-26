@@ -29,13 +29,13 @@ This project uses synthetic business data for portfolio and analytical demonstra
 
 ## Executive Sales Dashboard
 
-![Executive Dashboard](../screenshots/01_Executive_Dashboard.webp)
+![Executive Dashboard](../screenshots/01_Executive_Dashboard.PNG)
 
 ## Data Model
 
 The relational data model consists of five dimension tables and six fact tables connected through one-to-many relationships.
 
-![Data Model](../screenshots/02_Data_Model.webp)
+![Data Model](../screenshots/02_Data_Model.PNG)
 
 ## Key Analytical Features
 
