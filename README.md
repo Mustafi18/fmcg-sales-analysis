@@ -12,7 +12,7 @@ The objective is to transform transactional business data into actionable insigh
 
 ![Executive Dashboard](screenshots/01_Executive_Dashboard.PNG)
 
-[Explore Excel Analytics](excel/README.md) | [Download Excel Workbook](excel/FMCG_Sales_Analysis.xlsx)
+[Explore Excel Analytics](excel/README.md) | [Download Excel Workbook](excel/FMCG_Sales_Analysis.xlsx) | [Explore MySQL Analytics](sql/README.md)
 
 ## Dataset Overview
 
@@ -20,6 +20,7 @@ The objective is to transform transactional business data into actionable insigh
 |---|---:|
 | Analysis Period | 2024-2025 |
 | Data Tables | 11 |
+| Total Data Records | 278,175 |
 | Sales Transaction Lines | 100,000 |
 | Sales Employees | 60 |
 | Distributors | 40 |
@@ -56,16 +57,31 @@ The objective is to transform transactional business data into actionable insigh
 
 ## Data Model
 
-The Excel Power Pivot data model contains five dimension tables and six fact tables.
+The Excel Power Pivot and MySQL relational data models contain five dimension tables and six fact tables.
 
 ![Data Model](screenshots/02_Data_Model.PNG)
+
+## MySQL Analytics
+
+The MySQL module includes relational database design, bulk CSV import, data quality validation, advanced business analysis, and reusable reporting views.
+
+- 11 relational database tables
+- 278,175 imported records
+- 14 SQL scripts
+- 9 successful data quality checks
+- 3 reusable reporting views
+- Executive sales KPIs cross-validated against Excel
+
+![MySQL Executive KPIs](screenshots/SQL_Executive_KPI.PNG)
+
+[Explore Complete MySQL Analytics](sql/README.md)
 
 ## Tools & Technologies
 
 | Tool | Application | Status |
 |---|---|---|
 | Excel | Power Query, Power Pivot, DAX and Dashboards | Completed |
-| SQL | Database queries and business analysis | Planned |
+| SQL | MySQL database modeling, advanced queries and reporting views | Completed |
 | Power BI | Interactive business intelligence dashboards | Planned |
 | Python | Data analysis and reporting automation | Planned |
 | GitHub | Version control and documentation | In Progress |
@@ -74,7 +90,7 @@ The Excel Power Pivot data model contains five dimension tables and six fact tab
 
 - [data](data/) - Synthetic datasets
 - [excel](excel/) - Excel analytics workbook and documentation
-- [sql](sql/) - SQL business analysis
+- [sql](sql/) - MySQL business analysis and reporting views
 - [power-bi](power-bi/) - Power BI dashboards
 - [python](python/) - Python analytics and automation
 - [screenshots](screenshots/) - Portfolio previews
@@ -88,7 +104,11 @@ The Excel Power Pivot data model contains five dimension tables and six fact tab
 - [x] Interactive Executive Sales Dashboard
 - [x] Advanced Sales Operations Analytics
 - [x] Excel Documentation
-- [ ] SQL Business Analysis
+- [x] MySQL Relational Database Design
+- [x] SQL Data Import and Validation
+- [x] SQL Business Analysis
+- [x] SQL Reporting Views
+- [x] SQL Documentation
 - [ ] Power BI Dashboard
 - [ ] Python Analytics and Automation
 - [ ] Final Business Insights and Recommendations
